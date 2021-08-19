@@ -51,3 +51,12 @@ There's a lot to take in, but CodeMirror 6 is a really well designed system, and
 - **Decorations**
 
   A decoration is anything that is drawn into the editor that isn't the document itself. So, line numbers, the green bar for Prisma queries, tooltips, are all decorations. Even syntax highlighting is done with decorations. There are 4 kinds of decorations, which you can read about [here](https://codemirror.net/6/examples/decoration/). An extension can define decorations it wants to draw when it is defined.
+
+
+### Architecture
+
+Now that you know basic terminology, we can take a look at the editors' architecture.
+
+Extensions are at the heart of all functionality. An extension is anything that adds functionality to the editor. In our case, we have 6 [extensions](https://github.com/prisma/text-editors/tree/main/src/extensions).
+
+A lot of things can be coerced (implicitly type-casted) into an extension. Even an array of extensions can be coerced into a single extension. This means one extension can be built out of many other extensions. This is a very common pattern. You'll see that our Prisma Query extension is built out of multiple extensions, all of which provide one kind of functionality: https://github.com/prisma/text-editors/blob/main/src/extensions/prisma-query/index.ts
