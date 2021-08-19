@@ -18,7 +18,7 @@ yarn dev
 
 You can then head over to `http://localhost:3000/demo/index.html` to view the demo page.
 
-If you use VSCode, you can also use the `dev` VSCode task to start tthis development server.
+If you use VSCode, you can also use the `dev` VSCode task to start this development server.
 
 ### Code Style
 
@@ -32,4 +32,4 @@ j
 
 ### Committing
 
-While it isn't enforced, it's recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary)  whenever possible
+While it isn't enforced, it is recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary)  whenever possible
