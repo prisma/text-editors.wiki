@@ -20,19 +20,19 @@ Everything from CM is type-safe and lightly documented, so if you ever feel lost
 
 It also does not make sense for me to explain all code in this document, you'll grasp things more quickly if you get your hands dirty and explore the code yourself.
 
-#### appearance
+- **appearance**
 
   The [appearance](https://github.com/prisma/text-editors/blob/main/src/extensions/appearance/index.ts) extension bundles up a bunch of extensions that relate to how an editor looks. This includes the editor dimensions, the editor theme & syntax highlighting colors (this is usually called just "highlighting" in CM6).
 
-#### behaviour
+- **behaviour**
 
 The [behaviour](https://github.com/prisma/text-editors/blob/main/src/extensions/behaviour.ts) extension bundles up a bunch of extensions that control some common behaviour of all editors. "behaviour" is a very common word, so just think of this extension as containing everything that does not belong in any other extensions, and that is common to all 4 editors.
 
-#### keymap
+- **keymap**
 
 The [keymap](https://github.com/prisma/text-editors/blob/main/src/extensions/keymap.ts) extension packages up common keyboard shortcuts across the 4 kinds of editors.
 
-#### change-callback
+- **change-callback**
 
 The [change-callback](https://github.com/prisma/text-editors/blob/main/src/extensions/change-callback.ts) extension is the first actual custom extension. The goal of this extension is to register a Facet that is a function, and then call that function every time content inside the `EditorState`, aka the `Document` changes its value. As you can imagine, this is used to implement the `onChange` callback prop of the React component. This is your first look at a facet, so if you didn't quite "get" it by reading docs, this should make it clear.
 
