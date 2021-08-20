@@ -20,4 +20,8 @@ This is exactly how our TS Editor also works.
 
 ### tsserver
 
-At the heart of the TS API is `tsserver`, which
+At the heart of the TS API is `tsserver`, which is TypeScript's Language Server. tsserver is a very unique language server in that it is built to be able to run completely in the browser. This is how VSCode runs in your browser on StackBlitz etc., and also how Github Codespaces is a fully functional IDE right in your browser.
+
+Anyway, we can make use of this API as well, it's not some obscure closed-source implementation. The [@typescript/vfs](npmjs.com/@typescript/vfs) package is a wrapper around tsserver and is very well typed and documented. This is what we use to power our editor's Intellisense.
+
+Read the documentation of the NPM package and our `typescript` extension to learn more about how this works.
