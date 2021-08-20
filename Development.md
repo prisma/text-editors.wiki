@@ -44,6 +44,6 @@ Everything inside the `src` folder belongs to the library, and everything inside
 
 ---
 
-### Committing
+### Contributing
 
-While it isn't enforced, it is recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary) whenever possible
+While it isn't enforced, it is recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary) whenever possible. PRs are welcome, but please discuss changes before implementing them.
