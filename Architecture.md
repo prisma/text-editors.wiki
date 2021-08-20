@@ -6,6 +6,8 @@ Before we dive into the architecture, there's a bunch of terminology that needs 
 
 There's a lot to take in, but CodeMirror 6 is a really well designed system, and by the time you finish reading this page, I hope you'll appreciate it as much as I do! Try not to get overwhelmed if you can help it!
 
+---
+
 ### Terminology
 
 - **CodeMirror 6**
@@ -52,6 +54,7 @@ There's a lot to take in, but CodeMirror 6 is a really well designed system, and
 
   A decoration is anything that is drawn into the editor that isn't the document itself. So, line numbers, the green bar for Prisma queries, tooltips, are all decorations. Even syntax highlighting is done with decorations. There are 4 kinds of decorations, which you can read about [here](https://codemirror.net/6/examples/decoration/). An extension can define decorations it wants to draw when it is defined.
 
+----
 
 ### Architecture
 
