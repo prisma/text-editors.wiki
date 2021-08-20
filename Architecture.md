@@ -85,7 +85,7 @@ You'll see that some of these extensions are directly imported from a `@codemirr
 
 ---
 
-### Extensions
+### Custom Extensions
 
 In general, all 6 extensions follow a very similar file structure. There is usually an export at the very bottom that is a function that returns an array of extensions. Try to read extension files from the bottom to top, starting at the `export`, and then jumping to the individual extensions that make it up.
 
