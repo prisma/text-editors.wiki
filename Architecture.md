@@ -16,15 +16,14 @@ There's a lot to take in, but CodeMirror 6 is a really well designed system, and
 
 - **Immutability**
 
-  CM is built around the idea of immutability: any object, once created, cannot be changed. This might seem counter-intuituve at first, but immutability opens the door to some really nice-to-consume API design, as well as performance optimizations. The general idea is that you take the current value of the object & a changeset (a description of a set of changes), and you use these two things to generate a new object, instead of directly mutating the original object. (you'll see this in practice on the [Development](https://github.com/prisma/text-editors/wiki/Development) page.
-
+  CM is built around the idea of immutability: any object, once created, cannot be changed. This might seem counter-intuituve at first, but immutability opens the door to some really nice-to-consume API design, as well as performance optimizations. The general idea is that you take the current value of the object & a changeset (a description of a set of changes), and you use these two things to generate a new object, instead of directly mutating the original object.
 - **EditorView**
 
   An `EditorView` is the top-most container that holds everything. It is also responsible for rendering what you see on your screen.
 
 - **EditorState**
 
-  At any point in time, the state fully describes all the data in the editor. This includes almost everything: the document, selection ranges, extensions, decorations, and a ton more stuff. We'll work with this extensively on the [Development](https://github.com/prisma/text-editors/wiki/Development) page. The editor state is immutable.
+  At any point in time, the state fully describes all the data in the editor. This includes almost everything: the document, selection ranges, extensions, decorations, and a ton more stuff. The editor state is immutable.
 
 - **Document**
 
