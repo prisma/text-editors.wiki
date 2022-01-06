@@ -5,6 +5,9 @@
 
 # Documentation
 
+- [Usage](./Usage)
+  - [Vanilla JS](./Vanilla-JS)
+  - [React](./React)
 - [Language Server Protocol](./Language-Server-Protocol)
   - [Terminology](./LSP-Terminology)
   - [tsserver](./tsserver)
