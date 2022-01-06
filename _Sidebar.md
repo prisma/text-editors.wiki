@@ -10,10 +10,13 @@
   - [tsserver](./tsserver)
 - [CodeMirror](./CodeMirror)
   - [Terminology](./CodeMirror-Terminology)
+- [Vite](./Vite)
+- [Playwright](./Playwright)
 - [Architecture](./Architecture)
   - [File Structure](./File-Structure)
   - [Testing](./Testing)
 - [Operations](./Operations)
+  - [Build Scripts](./Build-Scripts)
   - [GitHub Actions](./GitHub-Actions)
   - [Releases](./Releases)
 
