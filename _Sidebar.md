@@ -18,6 +18,7 @@
 - [Playwright](./Playwright)
 - [Architecture](./Architecture)
   - [File Structure](./File-Structure)
+  - [Logging](./Logging)
   - [Editors](./Editors)
     - [TSEditor](./TSEditor)
     - [JSONEditor](./JSONEditor)
