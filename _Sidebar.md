@@ -10,6 +10,7 @@
   - [tsserver](./tsserver)
 - [CodeMirror](./CodeMirror)
   - [Terminology](./CodeMirror-Terminology)
+  - [Packages](./CodeMirror-Packages)
 - [Vite](./Vite)
 - [Playwright](./Playwright)
 - [Architecture](./Architecture)
@@ -17,6 +18,7 @@
   - [Testing](./Testing)
 - [Operations](./Operations)
   - [Build Scripts](./Build-Scripts)
+  - [Demo Deployment](./Demo-Deployment)
   - [GitHub Actions](./GitHub-Actions)
   - [Releases](./Releases)
 
