@@ -15,13 +15,14 @@
 - [Playwright](./Playwright)
 - [Architecture](./Architecture)
   - [File Structure](./File-Structure)
-  - [Testing](./Testing)
+  - [Custom Extensions](./Custom-Extensions)
+  - [Prisma Extension](./Prisma-Extension)
+- [Testing](./Testing)
 - [Operations](./Operations)
   - [Build Scripts](./Build-Scripts)
   - [Demo Deployment](./Demo-Deployment)
   - [GitHub Actions](./GitHub-Actions)
   - [Releases](./Releases)
-
 
 # Guides
 
