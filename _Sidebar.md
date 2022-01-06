@@ -11,7 +11,7 @@
 - [CodeMirror](./CodeMirror)
   - [Terminology](./CodeMirror-Terminology)
 - [Architecture](./Architecture)
-  - [File Structure](./File Structure)
+  - [File Structure](./File-Structure)
   - [Testing](./Testing)
 - [Operations](./Operations)
   - [GitHub Actions](./GitHub-Actions)
