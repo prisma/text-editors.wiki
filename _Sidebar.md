@@ -1,7 +1,7 @@
 # Getting Started
 
 - [Setting up](./Setting-up)
-- [Workflow](./Workflow)
+- [Development Workflow](./Development-Workflow)
 
 # Documentation
 
