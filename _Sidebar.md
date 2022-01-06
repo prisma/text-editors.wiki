@@ -28,6 +28,8 @@
     - [Change Callback](./Extensions-Change-Callback)
     - [Keymap](./Extensions-Keymap)
 - [Testing](./Testing)
+  - [Unit Tests](./Unit-Tests)
+  - [E2E Tests](./E2E-Tests)
 - [Operations](./Operations)
   - [Build Scripts](./Build-Scripts)
   - [Demo Deployment](./Demo-Deployment)
