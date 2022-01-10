@@ -2,12 +2,7 @@
 
 - [Setting up](./Setting-up)
 - [Development Workflow](./Development-Workflow)
-
-## Usage
-
 - [Usage](./Usage)
-  - [Vanilla JS](./Vanilla-JS)
-  - [React](./React)
 
 ## Tech
 
