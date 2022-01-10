@@ -8,9 +8,8 @@
 - [Vanilla JS](./Vanilla-JS)
 - [React](./React)
 
-## Documentation
+## Tech
 
-- [The Demo app](./Demo-app)
 - [Language Server Protocol](./Language-Server-Protocol)
   - [Terminology](./LSP-Terminology)
   - [tsserver](./tsserver)
@@ -19,6 +18,10 @@
   - [Packages](./CodeMirror-Packages)
 - [Vite](./Vite)
 - [Playwright](./Playwright)
+
+## Documentation
+
+- [The Demo app](./Demo-app)
 - [Architecture](./Architecture)
   - [File Structure](./File-Structure)
   - [Logging](./Logging)
