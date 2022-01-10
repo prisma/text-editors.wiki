@@ -3,3 +3,25 @@ Since the end product of this repository is a library, there's a demo project se
 Once the development server starts, you can visit the demo entrypoint in a browser (`http://localhost:3000/demo/index.html`), and start working.
 
 ### The Demo app
+
+![Demo app screenshot](./demo-app)
+
+### Code Style
+
+We use Prettier to format code. You'll find the config in the library's `package.json`
+
+If you use VSCode, code you type will be automatically formatted & imports will be sorted and pruned on file save.
+
+### Dependencies
+
+All dependency versions are pinned. If you add a new dependency, make sure it is pinned as well. You can set a yarn config to make sure that happens by default by running:
+
+```
+yarn config set save-prefix ""
+```
+
+### Contributing
+
+Learn more about the [Architecture](./Architecture) & [File Structure](./File-Structure) by referring to the respective wiki pages.
+
+While it isn't enforced, it is recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary) whenever possible. PRs are welcome, but please discuss changes before implementing them.
