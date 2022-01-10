@@ -1,1 +1,3 @@
-WIP
+[Playwright](https://playwright.dev) is a test runner that is primarily built for E2E tests for web apps via browser automation.
+
+However, we use it for our unit tests. Playright's test runner massively beats out Jest in my opinion, because it comes with built-in Typescript support, it is much quicker, and its configuration has a few really convinient features that we make use of. When we eventually have E2E tests, we'll be able to run them without any setup changes either.
