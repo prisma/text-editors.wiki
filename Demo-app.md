@@ -12,4 +12,4 @@ The demo app only has a single API endpoint. The `/run` endpoint contains a very
 
 ## Deployment
 
-The demo app is deployed to Vercel, under the `prisma-adp` team.
+The demo app is deployed to Vercel, under the `prisma-adp` team. All merges to `main` will trigger a new production deployment. All PRs get preview deployments.
