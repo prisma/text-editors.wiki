@@ -7,7 +7,6 @@
 ## Tech
 
 - [Language Server Protocol](./Language-Server-Protocol)
-  - [Terminology](./LSP-Terminology)
   - [tsserver](./tsserver)
 - [CodeMirror](./CodeMirror)
   - [Terminology](./CodeMirror-Terminology)
