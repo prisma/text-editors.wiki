@@ -1,6 +1,6 @@
 Since the end product of this repository is a library, there's a demo project set up that we use for development. Running `yarn dev` will start this demo project in watch mode. If you're on VSCode, running the `dev` task also does the same thing (<kbd>Cmd</kbd><kbd>Shift</kbd><kbd>P</kbd> > `Tasks: Run task` > `dev`)
 
-Once the development server starts, you can visit the demo entrypoint in a browser (`http://localhost:3000/demo/index.html`), and start working. If you're thinking about contributing, it will be immensely helpful to skip through this wiki.
+Once the development server starts, you can visit the demo entrypoint in a browser (`http://localhost:3000/demo/index.html`), and start working. If you're thinking about contributing, it will be immensely helpful to skim through this wiki.
 
 ## Code Style
 
@@ -18,6 +18,6 @@ yarn config set save-prefix ""
 
 ## Contributing
 
-If you're thinking about contributing, it will be immensely helpful to skip through this wiki.
+If you're thinking about contributing, it will be immensely helpful to skim through this wiki.
 
 While it isn't enforced, it is recommended to use [semantic commit messages](https://www.conventionalcommits.org/en/v1.0.0/#summary) whenever possible. PRs are welcome, but please discuss changes before implementing them.
