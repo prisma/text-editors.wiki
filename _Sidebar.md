@@ -1,13 +1,16 @@
-# Getting Started
+## Getting Started
 
 - [Setting up](./Setting-up)
 - [Development Workflow](./Development-Workflow)
 
-# Documentation
+## Usage
 
-- [Usage](./Usage)
-  - [Vanilla JS](./Vanilla-JS)
-  - [React](./React)
+- [Vanilla JS](./Vanilla-JS)
+- [React](./React)
+
+## Documentation
+
+- [The Demo app][./Demo-app)
 - [Language Server Protocol](./Language-Server-Protocol)
   - [Terminology](./LSP-Terminology)
   - [tsserver](./tsserver)
@@ -40,7 +43,7 @@
   - [GitHub Actions](./GitHub-Actions)
   - [Releases](./Releases)
 
-# Guides
+## Guides
 
 - [Changing this Wiki](./Changing-this-Wiki)
 - [Navigating the codebase](./Navigating-the-codebase)
