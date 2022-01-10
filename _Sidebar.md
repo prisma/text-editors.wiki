@@ -10,7 +10,7 @@
 
 ## Documentation
 
-- [The Demo app][./Demo-app)
+- [The Demo app](./Demo-app)
 - [Language Server Protocol](./Language-Server-Protocol)
   - [Terminology](./LSP-Terminology)
   - [tsserver](./tsserver)
