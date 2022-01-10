@@ -1,1 +1,17 @@
-WIP
+Here's a quick primer on LSP. It is meant as an introduction, and actual implementation details are slighly different.
+
+Ever wonder how there's hundreds of different IDEs with support for hundreds of different ways to write plugins for them, and thousands of programming laguages to support? If one were to "add support" for a language in an IDE, that support would probably not be very reusable. For example, adding support for Javascript in Sublime Text is probably very different from adding support for Javascript in Atom. But at the end of the day, the IntelliSense™️ (autocomplete, jump-to-definition, hover tooltips) pretty much remains the same across IDEs for a specific language. So ultimately, you're implementing all this logic multiple times, across IDEs, per language.
+
+To solve this, Microsoft came up with [Language Server Protocol](https://microsoft.github.io/language-server-protocol/), which is a way to split the "IntelliSense" from IDE-specific logic. Essentially, you have a server that holds a copy of a file (along with the IDE), and knows how to do very specific stuff if you ask it. For example, you can ask it what kind of autocomplete items are possible on line 21, column 32 of a file. This server then returns with a bunch of completion items. This logic isn't tied to a specific IDE. It does not matter if you request completions on Sublime / VSCode / Atom, for the same, they will always be the same.
+
+So in the LSP world, all IDEs are clients. Then, "adding support" for a language can benefit from a lot of code sharing. These LSP servers can be written and maintained separately, and editor-specific things can be maintained separately.
+
+To conclude, the way modern IDE IntelliSense works is:
+
+- You open up an IDE and it starts up an LSP server
+- When you open a file in the IDE, the IDE tells the LSP server that this file was opened, and gives the server the file contents. The LSP server then stores this "view" of a file
+- So essentially, there are two version of an open file: one that the IDE (LSP client) stores and displays on the screen, and another that the LSP server stores. These two versions MUST stay in sync so that IntelliSense works correctly.
+- When you change this file, the IDE tells the LSP server that the file has changed, and gives the LSP server the new file contents
+- Now let's say you hover over a specific keyword in the IDE. The IDE takes the line & column number of the file your mouse cursor is at, and asks the LSP server for all the information it has about this line / column number. The LSP server responds with, let's say, the type information, and the IDE then displays this information. All this is extremely quick, so it feels instant to you.
+
+This is exactly how our TS Editor also works.
