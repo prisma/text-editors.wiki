@@ -1,1 +1,48 @@
-WIP
+Before we can understand this codebase, there's a bunch of terminology that needs to be discussed. I would also recommend reading the CodeMirror 6 [System Guide](https://codemirror.net/6/docs/guide/), although I will try to cover everything relevant on this page.
+
+There's a lot to take in, so please try not to get overwhelmed if you can help it!
+
+---
+
+- **CodeMirror 6**
+
+  CodeMirror is a library to help build _code_ editors. CodeMirror 5 was extremely popular, and version 6 is a complete rewrite. If you've ever used CodeMirror (abbreviated as CM from now on) 5 before, forget everything you know. For the rest of this page, CM = CM6
+
+- **Immutability**
+
+  CM is built around the idea of immutability: any object, once created, cannot be changed. This might seem counter-intuituve at first, but immutability opens the door to some really nice-to-consume API design, as well as performance optimizations. The general idea is that you take the current value of the object & a changeset (a description of a set of changes), and you use these two things to generate a new object, instead of directly mutating the original object.
+- **EditorView**
+
+  An `EditorView` is the top-most container that holds everything. It is also responsible for rendering what you see on your screen.
+
+- **EditorState**
+
+  At any point in time, the state fully describes all the data in the editor. This includes almost everything: the document, selection ranges, extensions, decorations, and a ton more stuff. The editor state is immutable.
+
+- **Document**
+
+  This is a representation of the "value" of the editor at any given point in time, aka the text you see on the screen. The text is not stored directly as a string, but rather as a data structure that makes operating on the content more efficient. You'll never _need_ to know what this data structure actually is, but just know that if you log the document, you won't see the current value.
+
+- **State Fields**
+
+  A state field is a part of the state that holds a value. The state is built out of multiple state fields.
+
+- **Transactions**
+
+  Changes to the editor state are made via transactions. Since the editor state is immutable, a transaction is a changeset: a description of a change that is combined with an existing state to produce new state. For example, every time you type a character into the editor, a transaction is dispatched, that produces new state from the old state.
+
+- **EditorSelection**
+
+  This represents "selections" within the editor, aka the thing that happens when you drag your mouse across some text on a website. You'll also see these called selection ranges. There might be multiple selections in an `EditorState` (in case of multiple cursors), and a single cursor is treated as an empty selection.
+
+- **Extension**
+
+  Anything that adds functionality to the editor is an extension. A major change in CM6 is that the base editor is very lean, and almost everything is an extension: syntax highlighting, themes, code folding, linting, everything adds functionality to the core editor.
+
+- **Facets**
+
+  A `Facet` is a slot in the state for configuration. Multiple extensions can provide a value for a facet, and the facet is respsonsible for accumulating all these values into one. A common usage for this would be tab size. If two different extensions are loaded and they both want a different tab size, they'll provide different values of the tab size to the `EditorState.tabSize` facet, and the facet will consolidate the two values into one. How it does that is up to the facet. In this case, for example, it might want to choose the larger value. An extension can create an expose facets when it is defined. It can be a little tricky to understand its utility without looking at an example usage, so don't despair.
+
+- **Decorations**
+
+  A decoration is anything that is drawn into the editor that isn't the document itself. So, line numbers, the green bar for Prisma queries, tooltips, are all decorations. Even syntax highlighting is done with decorations. There are 4 kinds of decorations, which you can read about [here](https://codemirror.net/6/examples/decoration/). An extension can define decorations it wants to draw when it is defined.
