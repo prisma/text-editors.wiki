@@ -5,8 +5,9 @@
 
 ## Usage
 
-- [Vanilla JS](./Vanilla-JS)
-- [React](./React)
+- [Usage](./Usage)
+  - [Vanilla JS](./Vanilla-JS)
+  - [React](./React)
 
 ## Tech
 
