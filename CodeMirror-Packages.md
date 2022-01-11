@@ -1,1 +1,3 @@
-WIP
+CodeMirror 6 is built to be extremely granular, and such, there is no single package you can import to have an editor up and running.
+
+It will help TREMENDOUSLY if you read through all the [Examples](https://codemirror.net/6/examples/) that the documentation website has put together. The examples are very carefully crafted to demo everything you'll need in this codebase, so it is 100% worth it to go through them, in my opinion. They will also give you a pretty good idea of how to build a CM6 editor.
