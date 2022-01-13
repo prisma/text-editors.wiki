@@ -44,4 +44,3 @@
 ## Guides
 
 - [Changing this Wiki](./Changing-this-Wiki)
-- [Navigating the codebase](./Navigating-the-codebase)
